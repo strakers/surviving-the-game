@@ -1,4 +1,4 @@
-import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
+import type { BaseLayoutProps, LinkItemType } from 'fumadocs-ui/layouts/shared';
 import ChapterSelector from '@/components/ui/ChapterSelector';
 /**
  * Shared layout configurations
@@ -8,7 +8,7 @@ import ChapterSelector from '@/components/ui/ChapterSelector';
  * Docs Layout: app/docs/layout.tsx
  */
 export function baseOptions(withSelector = false): BaseLayoutProps {
-  const links = [];
+  const links: LinkItemType[] = [];
   if (withSelector) {
     links.push({
       type: 'custom',
