@@ -7,9 +7,11 @@ const withMDX = createMDX();
 // Build there with LOW_RESOURCE_BUILD=1 to use a single worker.
 const lowResource = process.env.LOW_RESOURCE_BUILD === '1';
 
-// Site is served from a sub-path. Exposed to the app as NEXT_PUBLIC_BASE_PATH
-// for URLs Next doesn't prefix itself (e.g. the search API fetch).
-const basePath = '/surviving-the-game';
+// In production the site is served from a sub-path; `next dev` stays at the
+// root (localhost:3000). Exposed to the app as NEXT_PUBLIC_BASE_PATH for URLs
+// Next doesn't prefix itself (e.g. the search API fetch).
+const isDev = process.env.NODE_ENV === 'development';
+const basePath = isDev ? '' : '/surviving-the-game';
 
 /** @type {import('next').NextConfig} */
 const config = {
