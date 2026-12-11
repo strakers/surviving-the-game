@@ -1,5 +1,6 @@
 floors:
   floor-1:
+    closure-time: 7 days
     regions:
       - name: Crystal Cave
         debut: 1 # double check
@@ -23,6 +24,7 @@ floors:
          - mercurial liquid # consumable, MR +3 permanently (not stackable)
          - iron blessing # consumable, PR +3 permenently (not stackable)
   floor-2:
+    closure-time: 10 days
     regions:
       - name: Goblin Forest
         debut: ...
@@ -33,6 +35,7 @@ floors:
       - name: Land of the Dead
         debut: ...
   floor-3:
+    closure-time: ???
     regions:
       - name: Witch's Forest
         debut: ...
@@ -41,12 +44,14 @@ floors:
       - name: Iron Rock Hills
         debut: ...
   floor-4:
+    closure-time: ???
     regions:
       - name: Sky Tower # name of whole region
         debut: ...
       - name: Tower of Courage # double check
         debut: ...
   floor-5:
+    closure-time: ???
     regions:
       - name: Great Demon's Realm # name of whole region
         debut: ?

@@ -7,12 +7,16 @@ wood:
     
 metal:
   tier 1:
+    - stone
+    - iron
   tier 2:
+    - steel
   tier 3: 
     - lithanium
     - idium
   tier 4:
   tier 5:
+    - arc # only available to dragonkin
     - adamantium # reduces atteibute dmg by 50%
     
 leather:
