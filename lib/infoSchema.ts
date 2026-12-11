@@ -23,4 +23,3 @@ export const infoSchema = z.object({
   type: z.string().optional(),
 }).optional();
 
-export default { infoSchema };
