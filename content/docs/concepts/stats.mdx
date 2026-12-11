@@ -1,48 +1,227 @@
 ---
-title: Statistics
+title: Stat Reference
 keywords: stats, base, effect, ability, performance, enhancement
+description: "All known stats and sub-stats, grouped by main stat."
+lastUpdated: "2026-12-11"
 ---
 
-Physical, Mental, Ability.
+export const Badge = ({ children }) => (
+  <span style={{ fontSize: "0.75em", padding: "0.1em 0.5em", border: "1px solid currentColor", borderRadius: "999px", marginLeft: "0.4em", opacity: 0.8 }}>
+    {children}
+  </span>
+);
 
-These were the three main stats, but if you pressed the [+] button next to them, thousands of detailed stats would appear.
+# Surviving the Game as a Barbarian — Stat Reference
 
-In Raphdonia, stas are measured by range (low, med, high, etc) rather than by numerical value. Low appears to be 20 and under, with medium beginning at 21.
+## Overview
 
-## Stat List
+There are three **main stats**:
 
-A list of the game's stats as detailed by [Hansoo Lee].
+| Main stat |  Other translations |
+| --- | --- |
+| **Physique** |  Body, Physical |
+| **Spirit** |  Mind, Mental |
+| **Special Ability** |  Ability, Supernatural |
 
-### Muscle Mass
-An ultra-rare stat that can only be obtained from a few monsters of level 3 or higher. The total number of strength values per unit of muscle mass increases by 1%. [^ch337]
+Each main stat has a **[+]** button. When you click it, it shows thousands of sub-stats.
 
-### Regeneration
-A stat similar to muscle mass. Compensates all healing and regeneration effects in proportion to the number. A morale stat that even applies to MP regeneration. [^ch392]
+In Raphdonia, as opposed to in the game, stats are measured by range (low, med, high, etc) rather than by numerical value. Low appears to be 20 and under, with medium beginning at 21.
+
+### How the stats work
+
+- Each sub-stat has a **coefficient**. When a sub-stat increases, the main stat increases by that coefficient. Example: a sub-stat with a coefficient of 0.5 adds 0.5 to the main stat for each +1.
+- Some high-value sub-stats have more than one coefficient.
+- At character creation, the game sets the base values at random, within default ranges.
+- Two characters with the same main stat value (for example, Physique 50) can have very different abilities. The sub-stats make the difference.
+- The main source of new stats is **essences**. A character absorbs an essence from a monster and gets its stat bonuses and skills.
+- Stats can be negative. Some essences give a penalty, for example `Flexibility −50`.
+
+### Legend
+
+- <Badge>Tier 1</Badge> — Highly valued stats.
+- <Badge>Inferred</Badge> — The category and description are a best guess from the name and from how the stat is used in the story.
+- <Badge>Alias</Badge> — Translations use different names for this stat.
+
+---
+
+## 1. Physique
+
+Stats for the body: strength, defense, senses, and physical form.
+
+### 1.1 Offense and movement
+
+| Sub-stat | Description |
+| --- | --- |
+| **Strength** <Badge>Tier 1</Badge> | Adjusts the weight that the character can carry and physical attack power. |
+| **Muscle Mass** | Very rare. Each point adds 1% to the total Strength value. |
+| **Agility** <Badge>Tier 1</Badge> | Increases movement speed, reflexes, and dynamic vision. |
+| **Flexibility** | Slightly increases the dodge (evasion) rate and the critical hit rate. Helps in narrow spaces and when landing. A low value makes the body stiff and stops some actions. |
+| **Accuracy** <Badge>Alias</Badge> | Adjusts the accuracy (hit) rate. Also called *Accuracy Rate*. |
+| **Cutting Power** | Increases attack power with swords and other edged weapons. Also called *Cutting Force*. |
+| **Leaping Power** <Badge>Alias</Badge> | Increases jump height. Also called *Jumping Power* or *Jump*. |
+| **Leg Power** <Badge>Inferred</Badge> | Power of the legs. Probably related to kicks, running, and jumps. Seen on Rank 8 essences. |
+| **Dexterity** <Badge>Inferred</Badge> | Skill and precision of the hands. Seen on Rank 9 essences. |
+| **Weight** <Badge>Alias</Badge> | Body weight. Affects knockback and the damage of blunt weapons. Also called *Body Weight*. |
+| **Threat Level** | How much monsters target the character (aggro). Bjorn's *Giantization* and *Wild Outburst* skills increase it. |
+| **Penetration / Destructive Power / Sharpness** | Offensive stats that some skills and items increase. |
+
+### 1.2 Defense and durability
+
+| Sub-stat | Description |
+| --- | --- |
+| **Physical Resistance** <Badge>Tier 1</Badge> | The main stat for tanks. Makes the skin stronger and increases defense against physical damage. |
+| **Bone Strength** <Badge>Alias</Badge> | Makes bones and teeth stronger and increases defense. An upper-tier defensive stat. Some translations use *Skeletal Density* or *Bone Density* for this stat (it affects defense and physical resistance). |
+| **Bone Density** <Badge>Alias</Badge> | NamuWiki lists this as a different stat from Bone Strength: it affects height, weight, and frame size. Translations often mix the two names. |
+| **Pain Resistance** <Badge>Alias</Badge> | Decreases the pain from damage. Very useful in "reality", where pain is real. Also called *Pain Tolerance*. |
+| **Natural Regeneration** <Badge>Tier 1</Badge> | Wounds heal over time. A very high value can slowly grow back lost limbs, but not large body parts. It does not recover stamina. |
+| **Durability** <Badge>Inferred</Badge> | General toughness of the body. Mentioned as a stat that the Slime essence decreases. |
+
+### 1.3 Stamina and body functions
+
+| Sub-stat | Description |
+| --- | --- |
+| **Stamina (Energy)** | A gauge that is separate from vitality (HP). When it drops below 10%, the character stops moving. Affects fatigue. |
+| **Endurance** | Affects maximum stamina and the stamina regeneration rate. |
+| **Lung Capacity** <Badge>Inferred</Badge> | Breath capacity. Probably affects how long the character can hold breath or keep up hard activity. |
+| **Appetite** | Shortens the time between meals (the fasting cycle). The story calls it insignificant. |
+| **Height** <Badge>Inferred</Badge> | Body height. Can be negative on an essence (for example, `Height −25`). |
+
+### 1.4 Senses
+
+| Sub-stat | Description |
+| --- | --- |
+| **Vision** <Badge>Alias</Badge> | Increases the range of long-distance (ranged) weapons and the character's visible range. Also called *Sight*. |
+| **Eyesight** | Makes the field of view wider and gives bonuses to stats such as evasion. |
+| **Sense of Smell** <Badge>Alias</Badge> | A factor for related special abilities. Past a threshold, the character can sense magic and track by scent. Also called *Smell*. |
+| **Hearing** <Badge>Alias</Badge> | Makes sounds clearer. Also called *Ear*. |
+| **Perception** <Badge>Inferred</Badge> | General awareness of the environment. Seen on Rank 9 essences. (Some translations use *Perception* for **Cognition**; see Spirit.) |
+
+---
+
+## 2. Spirit
+
+Stats for the mind: willpower, mental resistance, and judgment.
+
+| Sub-stat | Description |
+| --- | --- |
+| **Cognition** <Badge>Alias</Badge> | Affects visual acuity and the speed of judgment. A low value makes the body slow. A high value makes time feel slower. Some translations use *Perception*. |
+| **Fighting Spirit** | The character does not feel fear of any enemy and has an instinct for destruction. Helps the character get out of the *Fear* status. |
+| **Mentality** <Badge>Alias</Badge> | Increases resistance to mental magic and mental status ailments. Also called *Mental Power*. |
+| **Willpower** <Badge>Inferred</Badge> | Strength of will. Bjorn's Spirit Imprint (Stage 4) increases it together with Soul Power. |
+| **Control** | Gives protection against mental magic and fear. |
+| **Patience** <Badge>Inferred</Badge> | Seen on Rank 4 and Rank 9 essences. Exact effect not described. |
+| **Obsession** | Effect unknown, even to Bjorn. The only known fact is that it is a sub-stat of Spirit. It possibly makes a desire stronger. |
+| **Sixth Sense** | Increases intuition, detection of hidden spaces, and the hit rate. The default range at character creation is 0 to 50. A maximum default value is very high. |
+| **Adaptability** | Decreases the effect of debuffs over their duration. |
+| **Cognitive Interference** <Badge>Inferred</Badge> | Probably interferes with the cognition of others (for example, confusion or concealment). Seen on Goblin Archer essences. |
+| **Discernment** <Badge>Inferred</Badge> | Ability to judge and identify. Seen on the Manticore essence. |
+| **Luck** | Increases the chance of random effects, such as critical hits. |
+| **Restorative Power** | Increases all healing and regeneration, including MP (Soul Power) recovery. |
+| **Soul Regeneration** | Regeneration of the soul. The hardest stat to get. |
+
+---
+
+## 3. Special Ability
+
+Supernatural stats: magic, mana, and elemental affinity and resistance.
+
+### 3.1 Mana and soul
+
+| Sub-stat | Description |
+| --- | --- |
+| **Soul Power** <Badge>Alias</Badge> | The character's mana (MP). Used to activate abilities. Mainly increases with level and with some essences. Its regeneration speed is proportional to the total Soul Power. Also called *Spirit Power*. |
+| **Mana Sensitivity** | Sensitivity to mana. Rare and valuable. Seen on the Vampire essence. |
+| **Magic Power** | Magic reserve and output for magicians. Machine translations sometimes show it as "horsepower". |
+| **Divine Power** | Holy power that clerics and priests use. Can heal curses. |
+| **Absorption** <Badge>Inferred</Badge> | Seen on the Arbet essence. Exact effect not described. |
+
+### 3.2 Magic resistance
+
+| Sub-stat | Description |
+| --- | --- |
+| **Mana Resistance** <Badge>Alias</Badge> | Anti-magic power (항마력). A tank stat that resists magic damage and abnormal status effects. At 400 or more, the character is immune to suppression. Also called *Magic Resistance*, *Anti-Magic Power*, or *Exorcism* (a machine-translation error). NamuWiki lists it with the mental stats. |
+
+### 3.3 Elemental (attribute) sensitivity
+
+Sensitivity stats increase the power of skills of that element. They are the main stats for attribute damage dealers.
+
+| Sub-stat | Description |
+| --- | --- |
+| **Fire (Flame) Sensitivity** | Increases the power of fire skills. |
+| **Cold (Chill) Sensitivity** | Increases the power of cold skills. |
+| **Other attribute sensitivities** | Same rule for each element. |
+| **All-Attribute Sensitivity** | Increases the power of skills of all elements. Described as very valuable. |
+
+### 3.4 Elemental (attribute) resistance
+
+Resistance stats are defensive and are in the upper tiers.
+
+| Sub-stat | Description |
+| --- | --- |
+| **Fire (Flame) Resistance** | Decreases fire damage. |
+| **Cold (Chill) Resistance** | Decreases cold damage. |
+| **Lightning Resistance** | Decreases lightning damage. |
+| **Earth (Ground) Resistance** | Decreases earth damage. |
+| **Poison Resistance** <Badge>Alias</Badge> | Decreases poison damage. Above 100, the character can get addicted to poison. Also called *Poison Tolerance*. |
+| **Dark Resistance** | Decreases darkness damage. |
+| **Divine (Holy) Resistance** | Decreases holy damage. |
+| **Solar Resistance** | Resistance to sunlight. The Vampire essence gives a negative value. |
+| **All Tolerance** | Increases all resistances. |
+
+---
+
+## 4. Other stats
+
+The sources mention these stats but do not put them in one of the three main stats.
+
+| Stat | Description |
+| --- | --- |
+| **Fame** | Increases the chance of special events and quests. Increases the favorability of NPCs at first meeting. Low Fame can stop entry to the Imperial Capital. |
+| **Support** | Starts when the character becomes a leader. Affects tribal leadership, decreases opposition, and increases the success of policies and commands. |
+
+### Summary values shown on the status window
+
+These are not sub-stats. They are summary values on the character's status window.
+
+| Value | Description |
+| --- | --- |
+| **Level (Soul Level)** | Increases Soul Power and the maximum number of essences that the character can absorb. |
+| **Item Level** | Total value of the character's equipment. |
+| **General Combat Power** | Overall combat rating. Calculated from the main stats and the Item Level. |
+
+---
+
+## Example: essence stat blocks
+
+These examples show how sub-stats from the three main stats appear together on one essence.
+
+**Goblin Archer (Rank 9)** — Agility +2, Flexibility +4, Vision +6, Sense of Smell +2, Perception +2, Cognitive Interference +6, Accuracy +8, Poison Resistance +4, Obsession +7.
+
+**Corpse Golem (Rank 7)** — Pain Resistance +70, Bone Strength +55, Poison Resistance +12, Strength +15, Perception −5, Appetite +9, Weight +21.
+
+**Vampire (Rank 5, Guardian)** — Natural Regeneration +45, Strength +15, Agility +15, Mana Resistance +30, Physical Resistance +12, Soul Power +21, Mana Sensitivity +30, Dark Resistance +12, Solar Resistance −12.
+
+---
 
 ## Intricacies
-In [Dungeon and Stone], each stat has a coefficient, and according to that coefficient, physical, mental, and special ability stats increase.
+"In [Dungeon and Stone], each stat has a coefficient, and according to that coefficient, physical, mental, and special ability stats increase. For instance, for Dexterity, which has a coefficient of 0.5, increasing your Dexterity by +1 raises a special ability stat by 0.5. ‘High-value stats like Magic Resistance have a coefficient of 3.’ Anyway, that’s not the main point.
 
-For instance, for Dexterity, which has a coefficient of 0.5, increasing your Dexterity by +1 raises a special ability stat by 0.5.
+Most stats have a coefficient above 0, but sometimes you see stats with a negative coefficient. I called them negative stats. For example, among the stats you have, Impulse and Distrust fall into that category.” Basically if you get ‘+’ to a stat with negative coefficient, they have a negative effect on your Physical, Mental and Special ability stats. Conversely, when stats with a coefficient of zero or above are marked with a ‘-,’ they were what known as ‘debuff stats’. This was the case with the essence giving her Rupture, which gave her -30 control. Innate stats like luck or bone density do not increase." - Bjorn [^ch463].
 
-‘High-value stats like Magic Resistance have a coefficient of 3.’
+---
 
-Anyway, that’s not the main point.
+## Notes on sources
 
-Most stats have a coefficient above 0, but sometimes you see stats with a negative coefficient.
+- The story says there are "thousands" of sub-stats. This list contains only the stats that the sources name.
+- Stats with the <Badge>Inferred</Badge> label have no official description. Requires verification against the novel or manhwa before use as canon.
+- Translations differ between the official manhwa, fan translations, and wikis. The <Badge>Alias</Badge> label shows the alternative names.
 
-I called them negative stats. For example, among the stats you have, Impulse and Distrust fall into that category.”
+### Sources
 
-Basically if you get ‘+’ to a stat with negative coefficient, they have a negative effect on your Physical, Mental and Special ability stats.
-
-Conversely, when stats with a coefficient of zero or above are marked with a ‘-,’ they were what known as ‘debuff stats’
-
-This was the case with the essence giving her Rupture, which gave her -30 control.
-
-Innate stats like luck or bone density do not increase[^ch463].
-
-
-[^ch337]: See Chapter 337
-[^ch392]: See Chapter 392
-[^ch463]: See chapter 463.
-
-[Hansoo Lee]: /docs/characters/bjorn
+- [Dungeon & Stone — Surviving the Game as a Barbarian Wiki (Fandom)](https://surviving-the-game-as-a-barbarian.fandom.com/wiki/Dungeon_%26_Stone)
+- [Survive as a barbarian in game / setting — NamuWiki (English)](https://en.namu.wiki/w/%EA%B2%8C%EC%9E%84%20%EC%86%8D%20%EB%B0%94%EB%B0%94%EB%A6%AC%EC%95%88%EC%9C%BC%EB%A1%9C%20%EC%82%B4%EC%95%84%EB%82%A8%EA%B8%B0/%EC%84%A4%EC%A0%95)
+- [Bjorn Yandel / Essences — Fandom](https://surviving-the-game-as-a-barbarian.fandom.com/wiki/Bjorn_Yandel/Essences)
+- [Bjorn Yandel / Spirit Imprint — Fandom](https://surviving-the-game-as-a-barbarian.fandom.com/wiki/Bjorn_Yandel/Spirit_Imprint)
+- [Bestiary / Rank 9 — Fandom](https://surviving-the-game-as-a-barbarian.fandom.com/wiki/Bestiary/Rank_9)
+- [Essence — Fandom](https://surviving-the-game-as-a-barbarian.fandom.com/wiki/Essence)
+- Web novel, Chapter 18 (stat system introduction)

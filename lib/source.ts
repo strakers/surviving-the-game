@@ -27,5 +27,5 @@ ${processed}`;
 }
 
 export async function getBioData(page: InferPageType<typeof source>) {
-  return page.data?.bio;
+  return page.data.details;
 }

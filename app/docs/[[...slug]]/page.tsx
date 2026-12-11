@@ -51,7 +51,6 @@ export async function generateMetadata(
   return {
     title: page.data.title,
     description: page.data.description,
-    details: page.data?.details,
     openGraph: {
       images: getPageImage(page).url,
     },
